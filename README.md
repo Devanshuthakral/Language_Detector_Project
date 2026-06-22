@@ -29,8 +29,7 @@ A simple and accurate **Language Detection** application built using **Python** 
 ## ⚙️ Installation
 
 ```bash
-git clone https://github.com/your-username/Language-Detector.git
-
+git clone https://github.com/Devanshuthakral/Language_Detector_Project
 cd Language-Detector
 
 conda create -n nlp python=3.11
