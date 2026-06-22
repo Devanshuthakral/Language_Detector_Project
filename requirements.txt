@@ -1,3 +1,2 @@
 streamlit
-langdetect
-langcodes
+lingua-language-detector
